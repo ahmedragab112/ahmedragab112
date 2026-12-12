@@ -41,11 +41,11 @@ Currently senior Flutter developer at **CHD**, and shipping my own macOS app, [*
 | **Te-Deal** | Multi-app e-commerce suite with last-mile delivery | [Supplier](https://play.google.com/store/apps/details?id=com.deal.suppliers) · [Customer](https://play.google.com/store/apps/details?id=com.deal.customer) · [Delivery](https://play.google.com/store/apps/details?id=com.deals.delivery) | [Supplier](https://apps.apple.com/eg/app/te-deal-supplier/id6738048964) · [Customer](https://apps.apple.com/eg/app/te-deal-merchant/id6520395835) · [Delivery](https://apps.apple.com/eg/app/te-deal-delivery/id6744368580) |
 | **Ma3ak** | Medical services — provider verification and consumer booking | — | [Provider](https://apps.apple.com/us/app/ma3ak-provider/id1600233482) · [Consumer](https://apps.apple.com/us/app/ma3ak/id1600054404) |
 | **Attendly** | Employee attendance with online check-in/out | [Install](https://play.google.com/store/apps/details?id=com.attndly.app) | [Install](https://apps.apple.com/eg/app/attndly/id6741811652) |
-| **Formado** | Health and fitness — workouts, coaching, meal prep | [Install](https://play.google.com/store/apps/details?id=com.mrperfection.formadoapp) | [Install](https://apps.apple.com/us/app/formado/id6754535518) |
+| **Formado** | Health and fitness — workouts, coaching, meal prep | [Install](https://play.google.com/store/apps/details?id=com.mrperfection.formadoapp) | — |
 | **Shaffaf** | Dental orthodontics — clear aligner treatment tracking | — | [Install](https://apps.apple.com/us/app/shaffaf-atm/id6754895936) |
 | **Allaw** | Auto parts marketplace with price comparison | — | [Install](https://apps.apple.com/us/app/allaw/id6760430602) |
 | **3j&s** | Investment platform connecting founders and investors | — | [Install](https://apps.apple.com/us/app/3j-s/id6757923287) |
-| **Bakery Khan** | Bakery ordering and delivery tracking | — | [Install](https://apps.apple.com/us/app/bakery-khan/id6761345667) |
+| **Bakery Khan** | Bakery ordering and delivery tracking | — | [Install](https://apps.apple.com/us/app/bakery-khan/id6772743513) |
 | **Moddi** | Quran learning connecting students with instructors | — | [Install](https://apps.apple.com/us/app/moddi/id6779695172) |
 
 ## What I Work With
@@ -70,3 +70,4 @@ Currently senior Flutter developer at **CHD**, and shipping my own macOS app, [*
 ---
 
 *Building small, sharp tools — currently [Nook](https://github.com/ahmedragab112/nook) for macOS.*
+
