@@ -31,7 +31,7 @@ Currently senior Flutter developer at **CHD**, and shipping my own macOS app, [*
 
 ## Shipped in Production
 
-**16+ apps live on Google Play and the App Store.** The company repos are private; the apps themselves are not.
+**18+ apps live on Google Play and the App Store.** The company repos are private; the apps themselves are not.
 
 | App | What it does | Google Play | App Store |
 | --- | --- | --- | --- |
@@ -43,10 +43,12 @@ Currently senior Flutter developer at **CHD**, and shipping my own macOS app, [*
 | **Attendly** | Employee attendance with online check-in/out | [Install](https://play.google.com/store/apps/details?id=com.attndly.app) | [Install](https://apps.apple.com/eg/app/attndly/id6741811652) |
 | **Formado** | Health and fitness — workouts, coaching, meal prep | [Install](https://play.google.com/store/apps/details?id=com.mrperfection.formadoapp) | — |
 | **Shaffaf** | Dental orthodontics — clear aligner treatment tracking | — | [Install](https://apps.apple.com/us/app/shaffaf-atm/id6754895936) |
-| **Allaw** | Auto parts marketplace with price comparison | — | [Install](https://apps.apple.com/us/app/allaw/id6760430602) |
-| **3j&s** | Investment platform connecting founders and investors | — | [Install](https://apps.apple.com/us/app/3j-s/id6757923287) |
+| **Allaw** | Auto parts marketplace with price comparison | — | — |
+| **3j&s** | Investment platform connecting founders and investors | — | — |
 | **Bakery Khan** | Bakery ordering and delivery tracking | — | [Install](https://apps.apple.com/us/app/bakery-khan/id6772743513) |
-| **Moddi** | Quran learning connecting students with instructors | — | [Install](https://apps.apple.com/us/app/moddi/id6779695172) |
+| **Moddi** | Quran learning connecting students with instructors | [Install](https://play.google.com/store/apps/details?id=com.mrperfection.moddi) | — |
+| **LabZone** | Dental labs, clinics and suppliers platform | [Install](https://play.google.com/store/apps/details?id=com.labzone.sesshat) | — |
+| **مضيء المحفظ** | Quran memorisation circles for teachers | [Install](https://play.google.com/store/apps/details?id=com.modieInstructor.app) | — |
 
 ## What I Work With
 
